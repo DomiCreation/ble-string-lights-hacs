@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/app-logo.png" alt="Logo der Lumineo LED’s Connect App" width="120">
+  <img src="docs/images/app-logo.png" alt="Lumineo LED’s Connect app logo" width="120">
 </p>
 
 # BLE String Lights for Home Assistant 🇺🇸
