@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/app-logo.png" alt="Lumineo LED’s Connect app logo" width="120">
+</p>
+
 # BLE String Lights for Home Assistant 🇺🇸
 
 Custom integration that controls Bluetooth LED string lights (the kind otherwise operated with the iPhone app) directly from Home Assistant. **Tested with Lumineo light chain/string lights (Lumineo LED’s Connect lights).**
